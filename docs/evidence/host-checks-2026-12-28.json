@@ -1,0 +1,134 @@
+{
+  "scope": "HOST synthetic only; no build, boot, inference or acceptance",
+  "started_local": "2026-12-28T15:32:02.6201937+03:00",
+  "runners": {
+    "Python 3.14.7": {
+      "exit": 0,
+      "output": [
+        "HOST ARCH-01",
+        ".........",
+        "----------------------------------------------------------------------",
+        "Ran 9 tests in 0.001s",
+        "",
+        "OK",
+        "HOST QA-01",
+        ".........................",
+        "----------------------------------------------------------------------",
+        "Ran 25 tests in 2.185s",
+        "",
+        "OK",
+        "HOST AI-02",
+        "...............",
+        "----------------------------------------------------------------------",
+        "Ran 15 tests in 0.002s",
+        "",
+        "OK",
+        "HOST RES-01",
+        "........",
+        "----------------------------------------------------------------------",
+        "Ran 8 tests in 0.014s",
+        "",
+        "OK",
+        "HOST LIC-01",
+        "......",
+        "----------------------------------------------------------------------",
+        "Ran 6 tests in 0.002s",
+        "",
+        "OK",
+        "Valid inventory: 14 records. Readiness not checked.",
+        "HOST checks only. No dependency approval or guest evidence."
+      ],
+      "test_count": 63
+    },
+    "Python 3.12.0": {
+      "exit": 0,
+      "output": [
+        "HOST ARCH-01",
+        ".........",
+        "----------------------------------------------------------------------",
+        "Ran 9 tests in 0.002s",
+        "",
+        "OK",
+        "HOST QA-01",
+        ".........................",
+        "----------------------------------------------------------------------",
+        "Ran 25 tests in 2.164s",
+        "",
+        "OK",
+        "HOST AI-02",
+        "...............",
+        "----------------------------------------------------------------------",
+        "Ran 15 tests in 0.002s",
+        "",
+        "OK",
+        "HOST RES-01",
+        "........",
+        "----------------------------------------------------------------------",
+        "Ran 8 tests in 0.016s",
+        "",
+        "OK",
+        "HOST LIC-01",
+        "......",
+        "----------------------------------------------------------------------",
+        "Ran 6 tests in 0.002s",
+        "",
+        "OK",
+        "Valid inventory: 14 records. Readiness not checked.",
+        "HOST checks only. No dependency approval or guest evidence."
+      ],
+      "test_count": 63
+    }
+  },
+  "inventory": {
+    "m0": {
+      "exit": 1,
+      "output": [
+        "BLOCKED m0 (10): git, limine, limine-protocol, ovmf-code, ovmf-vars, python, qemu, rust-core, rust-toolchain, xorriso"
+      ]
+    },
+    "ai-llama": {
+      "exit": 1,
+      "output": [
+        "BLOCKED ai-llama (6): git, llama.cpp, model-weights, python, rust-toolchain, tokenizer"
+      ]
+    },
+    "ai-candle": {
+      "exit": 1,
+      "output": [
+        "BLOCKED ai-candle (6): candle, git, model-weights, python, rust-toolchain, tokenizer"
+      ]
+    }
+  },
+  "source_sha256": {
+    "ARCH-01/build_identity.py": "83da20be015443d10d37316f76abca386fee5e19e6d5138e38f50fbf571ab415",
+    "ARCH-01/test_build_identity.py": "2d349a12b65719929b27678a95df605e182cd52475fbf4bb660647729fbd657d",
+    "ARCH-01/verify_host.py": "b058dcf9de4e44de3899f091670d7af968068d1c0a0d576f28bac2f4a8eaa4ca",
+    "LIC-01/check_inventory.py": "587f1f0e2f8a1fe5627ff36ff1d1efed8f76994728868f40b243bbf27533bef9",
+    "LIC-01/test_inventory.py": "3895941e4633de96bb0a97229bf21d8ed239b2483edc100cd2cda1202e445aa5",
+    "RES-01/governor.py": "d7ce64549a8c52e80d297663a250134ab97f64d3a274cf7acee28863458ffe0f",
+    "RES-01/test_governor.py": "1194a0245db96ba8585149bb56236a5e80bece6b277fd7d31a51bc36cabb27d0",
+    "QA-01/fixture_capture.py": "f44b87837540e4efe320c98bfa9042470f38a522b85bb605e04464e9af454000",
+    "QA-01/serial_verdict.py": "63c79ff144a2f283d848a4eb918da57aea128e5855c973c22a449400f337a25a",
+    "QA-01/synthetic_producer.py": "54d8ce51679355dc8e59024c639c6ef0a615d3945e09196b4c69263b73eb8284",
+    "QA-01/test_fixture_capture.py": "d234874fa7476fcdc43f6d474efff04ff2c97cfb3ebfe5ba42de8ad63c143b0c",
+    "QA-01/test_serial_verdict.py": "7f98bab07fb36a0cd63d4934887bcdcaa768ffffa01fccba16b29ba3517d4057",
+    "AI-02/policy.py": "0d8c4ab60c24d1d81ed158dd8a79c38492cb6004a55e19122978ace1a4ca967f",
+    "AI-02/test_policy.py": "d6d34f3df4d862e773cdec627e3ea33b8a294c2e1c58232c8308c1102b0491bb",
+    "LIC-01/THIRD_PARTY.yml": "29fb652318035cfe69d5b890622dbe92bdb31a50403ee9b8f9e7be6cb25bb062"
+  },
+  "trace": {
+    "exit": 0,
+    "output": [
+      "HOST synthetic decisions; CPU order: foreground, user, background, VM",
+      "1: used=60% low cpu=(46, 27, 18, 9) hidden=False ai=idle grant=True propose_unload=False",
+      "2: used=75% high cpu=(55, 27, 9, 9) hidden=True ai=idle grant=False propose_unload=False",
+      "3: used=72% high cpu=(55, 27, 9, 9) hidden=True ai=active grant=True propose_unload=False",
+      "4: used=90% critical cpu=(63, 24, 8, 5) hidden=True ai=active grant=True propose_unload=False",
+      "5: used=82% critical cpu=(63, 24, 8, 5) hidden=True ai=idle grant=True propose_unload=True",
+      "6: used=80% high cpu=(55, 27, 9, 9) hidden=True ai=absent grant=False propose_unload=False",
+      "7: used=66% high cpu=(55, 27, 9, 9) hidden=False ai=absent grant=False propose_unload=False",
+      "8: used=65% low cpu=(46, 27, 18, 9) hidden=False ai=absent grant=False propose_unload=False",
+      "ticks=8 transitions=4 unload_proposals=1 cpu_totals=(438, 210, 88, 64)"
+    ]
+  }
+}
