@@ -54,8 +54,11 @@ def validate(data):
     for name, row in rows.items():
         require(type(row) is dict and set(row) == FIELDS, f"{name}: invalid fields")
         status = row["status"]
-        require(status in ("pending", "blocked", "approved"), f"{name}: unknown decision")
-        nullable = EVIDENCE if status != "approved" else set()
+        require(status in ("pending", "blocked", "verified", "approved"), f"{name}: unknown decision")
+        nullable = EVIDENCE if status in ("pending", "blocked") else set()
+        if status == "verified":
+            nullable = {"approval_ref"}
+            require(row["approval_ref"] is None, f"{name}: verified is not approved")
         if status == "blocked":
             nullable = nullable | {"upstream"}
         for field, value in row.items():
@@ -72,11 +75,12 @@ def validate(data):
                 require(re.fullmatch("[0-9a-f]{64}", value), f"{name}: invalid SHA-256")
         require(row["distribution"] == NON_HOST.get(name, "host-only"),
                 f"{name}: scope changed")
-        if status == "approved":
+        if status in ("verified", "approved"):
             require(not any(row[k].strip().lower() in {"unknown", "pending", "tbd", "noassertion"}
-                            for k in EVIDENCE), f"{name}: unresolved evidence")
+                            for k in EVIDENCE - nullable), f"{name}: unresolved evidence")
             require(row["pin"].strip().lower() not in {"main", "master", "trunk", "latest", "stable"},
                     f"{name}: floating pin")
+        if status == "approved":
             require(APPROVED_RECORDS.get(name) == fingerprint(name, row),
                     f"{name}: no matching owner-reviewed record")
     return rows

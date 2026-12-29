@@ -1,6 +1,6 @@
 # GhostOS | ARCH-01 | 2026-12-28
 
-Nikita approved ADR-001 through ADR-004 in the kickoff conversation. No other ADR, dependency, distribution, API freeze or milestone is approved. Source: GhostOS-Research-v0.2 (internal); detailed launch and M1 proposals still require review. No base commit. This workspace has no remote.
+Nikita approved ADR-001 through ADR-004 in the kickoff conversation. No other ADR, dependency, distribution, API freeze or milestone is approved. Source: GhostOS-Research-v0.2 (internal); detailed launch and M1 proposals still require review. The local Git root is e7c6f6e. This workspace has no remote.
 
 ## Scope
 
@@ -13,18 +13,13 @@ Build an independent desktop OS. Start with a small original x86-64 kernel targe
 - Negative fixtures: missing/stale marker, wrong build from same commit, duplicate, contradictory output, timeout after success, incorrect exit, injected guest panic. Offline parser fixtures are HOST only. Real acceptance requires independent clean checkout, matching image digest, validated handoff, 20 consecutive cold boots and actual guest negatives with raw logs.
 - M1: separate user address spaces, bounded versioned IPC, kernel-derived identities, attenuated rights, no wire pointers, no unrestricted physical mapping. See docs/api for proposals; no implementation authorization for M1.
 
-## Allowed preparation in parallel
+## Local M0 authorization (2026-12-29)
 
-- QA-01: HOST-only serial verdict tests for the proposal; no VM or substitute guest proof.
-- AI-02: HOST-only synthetic policy model. A model may propose but never authorize. Trusted review binds a one-use grant to exact operation, object/version, immutable arguments, session, identity and expiry. Refuse replay, changed conditions, wrong scope and unbounded input. No real files, network, shell, actual model or implicit credentials.
-- LIC-01: create inventory and checks, keep unknowns blocked; no downloads or installs. Pre-existing Python standard library only for all host checks; not a target dependency.
-- BOOT-01 and AI-01 require approved provenance and licenses, not just ADR approval. No code that boots a machine, external inference, public CI, system modifications or publication.
+Nikita requested local source commits, development tools, WSL2 solely as a host, and a real isolated kernel trial with the ten verified inputs. This supersedes the original HOST-only restriction for BOOT-01 and QA-01 only. A successful local experiment does not approve any dependency record, distribution or milestone. Keep the owner gate separate. Verify pinned files before each build and test series; do not boot on physical hardware.
 
-### Follow-up: HOST experiments only (2026-12-28)
-
-- QA-01: test bounded collection and process lifecycle using only controlled Python fixtures. Keep capture data in memory, no generated guest logs, no VM launcher. Capture timeouts must not count as a clean exit.
-- RES-01: model the proposed resource policy from the founder vision with deterministic synthetic traces and standard-library tests. No operating-system controls, network, real resource monitoring or claims about native performance. This is exploratory work, not acceptance of ADR-012.
-- LIC-01: compare public upstream metadata for candidate versions in a separate review note. Do not fetch or execute packages. Candidate observations never authorize a dependency.
+- QA-01: an additional no-media run must show working firmware but no guest success. It never contributes to the 20. A missing QEMU or broken launch is not a negative result.
+- LIC-01: preserve provenance, exact pins, local license references and unresolved distribution questions. A digest is not a license grant.
+- AI-02 and RES-01: synthetic HOST work only. No actual model, host controls, network, shell actions, or implicit credentials. M4 cache comparison is backlog only.
 
 ## Evidence
 

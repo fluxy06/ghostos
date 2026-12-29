@@ -1,0 +1,437 @@
+{
+  "origin": "Ubuntu 24.04 amd64",
+  "packages": {
+    "acl": {
+      "architecture": "amd64",
+      "cache_name": "acl_2.3.2-1build1.1_amd64.deb",
+      "checked_regular_files": 8,
+      "copyright_file": "usr/share/doc/acl/copyright",
+      "copyright_sha256": "9a2dfb4a5abc7e84be2cc41f1089be665519c9409549296f6c19de57ab1d37c2",
+      "sha256": "0beec20d005bb4b3138ac9c99ab7c10a06acaf1ea1ad4e10ad760e56561edd58",
+      "size": 39398,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/a/acl/acl_2.3.2-1build1.1_amd64.deb",
+      "version": "2.3.2-1build1.1"
+    },
+    "git": {
+      "architecture": "amd64",
+      "cache_name": "git_1%3a2.43.0-1ubuntu7.5_amd64.deb",
+      "checked_regular_files": 684,
+      "copyright_file": "usr/share/doc/git/copyright",
+      "copyright_sha256": "e7efbd67e2dac6d950e4607b541778a610561ec77562b8b0a9704a7a3fcbc39c",
+      "sha256": "ed3a35ddf6bc131de8153dcbb66ffacb62285504d4fbb9ee8f6ef0507b71b77e",
+      "size": 3686538,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/git/git_2.43.0-1ubuntu7.5_amd64.deb",
+      "version": "1:2.43.0-1ubuntu7.5"
+    },
+    "git-man": {
+      "architecture": "all",
+      "cache_name": "git-man_1%3a2.43.0-1ubuntu7.5_all.deb",
+      "checked_regular_files": 189,
+      "copyright_file": "usr/share/doc/git-man/copyright",
+      "copyright_sha256": "e7efbd67e2dac6d950e4607b541778a610561ec77562b8b0a9704a7a3fcbc39c",
+      "sha256": "d647180da36836a43e2dbac4a589a6e882dd3b18f96885853aa35f48bfb458bf",
+      "size": 1101244,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/git/git-man_2.43.0-1ubuntu7.5_all.deb",
+      "version": "1:2.43.0-1ubuntu7.5"
+    },
+    "ipxe-qemu": {
+      "architecture": "all",
+      "cache_name": "ipxe-qemu_1.21.1+git-20220113.fbbdc3926-0ubuntu2_all.deb",
+      "checked_regular_files": 18,
+      "copyright_file": "usr/share/doc/ipxe-qemu/copyright",
+      "copyright_sha256": "6550492838b38a2b58829e881ca08830233a7461ce95550fb152cb39c62d3dfa",
+      "sha256": "1f1612934b6ddaf4dd633760dfe5ef2a79ea2507341fd5efe394ff589a044707",
+      "size": 1564600,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/i/ipxe/ipxe-qemu_1.21.1%2bgit-20220113.fbbdc3926-0ubuntu2_all.deb",
+      "version": "1.21.1+git-20220113.fbbdc3926-0ubuntu2"
+    },
+    "libaio1t64": {
+      "architecture": "amd64",
+      "cache_name": "libaio1t64_0.3.113-6build1.1_amd64.deb",
+      "checked_regular_files": 3,
+      "copyright_file": "usr/share/doc/libaio1t64/copyright",
+      "copyright_sha256": "ce7a117c09040eeba9405980852248d95d8365102d1f79123a439d4c44e69717",
+      "sha256": "433212b33e26d424605c01cec1de33b63f2cc12870987b4cb7b3625baba66a19",
+      "size": 7210,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/liba/libaio/libaio1t64_0.3.113-6build1.1_amd64.deb",
+      "version": "0.3.113-6build1.1"
+    },
+    "libasound2-data": {
+      "architecture": "all",
+      "cache_name": "libasound2-data_1.2.11-1ubuntu0.6_all.deb",
+      "checked_regular_files": 80,
+      "copyright_file": "usr/share/doc/libasound2-data/copyright",
+      "copyright_sha256": "9b356b4fae53b5d5e7668e048f085d68a5039de7b6afbf465f50e81513334062",
+      "sha256": "502ad7fc6fa9d27a91a158ba08257a31dfab9fc26132aeb768dbc42db9c068c8",
+      "size": 21812,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/a/alsa-lib/libasound2-data_1.2.11-1ubuntu0.6_all.deb",
+      "version": "1.2.11-1ubuntu0.6"
+    },
+    "libasound2t64": {
+      "architecture": "amd64",
+      "cache_name": "libasound2t64_1.2.11-1ubuntu0.6_amd64.deb",
+      "checked_regular_files": 5,
+      "copyright_file": "usr/share/doc/libasound2t64/copyright",
+      "copyright_sha256": "9b356b4fae53b5d5e7668e048f085d68a5039de7b6afbf465f50e81513334062",
+      "sha256": "6a06c3182e0299803bc51b58ba0b00ebdc675913df537a1560b3b47c4054582f",
+      "size": 397330,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/a/alsa-lib/libasound2t64_1.2.11-1ubuntu0.6_amd64.deb",
+      "version": "1.2.11-1ubuntu0.6"
+    },
+    "libbrlapi0.8": {
+      "architecture": "amd64",
+      "cache_name": "libbrlapi0.8_6.6-4ubuntu5_amd64.deb",
+      "checked_regular_files": 3,
+      "copyright_file": "usr/share/doc/libbrlapi0.8/copyright",
+      "copyright_sha256": "13256f84d3d8dc0f881e8ff6a061f189248e690c22b3320a92b9d9030203bf4a",
+      "sha256": "82272b3090c912e45d92ff7ed200de289c47e504513559377a6f6c5a372cbcf5",
+      "size": 31388,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/b/brltty/libbrlapi0.8_6.6-4ubuntu5_amd64.deb",
+      "version": "6.6-4ubuntu5"
+    },
+    "libburn4t64": {
+      "architecture": "amd64",
+      "cache_name": "libburn4t64_1.5.6-1.1build1_amd64.deb",
+      "checked_regular_files": 7,
+      "copyright_file": "usr/share/doc/libburn4t64/copyright",
+      "copyright_sha256": "b4735cc6f50842d9409bb8f49a6c82791c12de91f21765b15b64a29bd15c8572",
+      "sha256": "1ffba645a32e490ef69b3142d12d5a02f1efc495f11179202a760e04baf03c19",
+      "size": 158128,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libb/libburn/libburn4t64_1.5.6-1.1build1_amd64.deb",
+      "version": "1.5.6-1.1build1"
+    },
+    "libcacard0": {
+      "architecture": "amd64",
+      "cache_name": "libcacard0_1%3a2.8.0-3build4_amd64.deb",
+      "checked_regular_files": 3,
+      "copyright_file": "usr/share/doc/libcacard0/copyright",
+      "copyright_sha256": "4a7ad226b2e035be126c3b93c949a021f3aa0e04c751c2981e6b1fa1389a553f",
+      "sha256": "7a75de14b0fdff2828a3d218a49e7fe4da2df533185ba9ccbabd0647db05e33c",
+      "size": 36546,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libc/libcacard/libcacard0_2.8.0-3build4_amd64.deb",
+      "version": "1:2.8.0-3build4"
+    },
+    "libdaxctl1": {
+      "architecture": "amd64",
+      "cache_name": "libdaxctl1_77-2ubuntu2_amd64.deb",
+      "checked_regular_files": 3,
+      "copyright_file": "usr/share/doc/libdaxctl1/copyright",
+      "copyright_sha256": "08c91e2985450b08ec7bee049c0c1f897dfa60d94fc4dea65c0a9564f8b6d1f8",
+      "sha256": "c6629b49c79343fb11ae404aeaa3156f051168da6c6d3d9d8d516acd94705061",
+      "size": 21404,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/n/ndctl/libdaxctl1_77-2ubuntu2_amd64.deb",
+      "version": "77-2ubuntu2"
+    },
+    "libfdt1": {
+      "architecture": "amd64",
+      "cache_name": "libfdt1_1.7.0-2build1_amd64.deb",
+      "checked_regular_files": 3,
+      "copyright_file": "usr/share/doc/libfdt1/copyright",
+      "copyright_sha256": "95953beda954a8ebe99bdc54ac0ea947ec2644a30ba3b3b198646190a8a17c60",
+      "sha256": "274d20dfab9d6b216b5de85446a93f6ce5b2cd82c847b8dfdc508577f76eb96a",
+      "size": 20128,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/d/device-tree-compiler/libfdt1_1.7.0-2build1_amd64.deb",
+      "version": "1.7.0-2build1"
+    },
+    "libibverbs1": {
+      "architecture": "amd64",
+      "cache_name": "libibverbs1_50.0-2ubuntu0.2_amd64.deb",
+      "checked_regular_files": 4,
+      "copyright_file": "usr/share/doc/libibverbs1/copyright",
+      "copyright_sha256": "37f80110080a724e03aa331779884c00860d8a0033cd7ca47030dd0f17794b4b",
+      "sha256": "8489558105ee1d1c65ae6e0f1bac0e9b15f314a68f106ee9a63c89821242bd8e",
+      "size": 67960,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/r/rdma-core/libibverbs1_50.0-2ubuntu0.2_amd64.deb",
+      "version": "50.0-2ubuntu0.2"
+    },
+    "libisoburn1t64": {
+      "architecture": "amd64",
+      "cache_name": "libisoburn1t64_1%3a1.5.6-1.1ubuntu3_amd64.deb",
+      "checked_regular_files": 7,
+      "copyright_file": "usr/share/doc/libisoburn1t64/copyright",
+      "copyright_sha256": "6a0d5bcd8280fa0b5da982b8619cee268e33c8b2f9b5440273705d587c637606",
+      "sha256": "0ddf6338c1ae7a30bf40a1222f5defebb7415bd46d64f57071c93f132d8c8a93",
+      "size": 405162,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libi/libisoburn/libisoburn1t64_1.5.6-1.1ubuntu3_amd64.deb",
+      "version": "1:1.5.6-1.1ubuntu3"
+    },
+    "libisofs6t64": {
+      "architecture": "amd64",
+      "cache_name": "libisofs6t64_1.5.6.pl01-1.1ubuntu2_amd64.deb",
+      "checked_regular_files": 7,
+      "copyright_file": "usr/share/doc/libisofs6t64/copyright",
+      "copyright_sha256": "d96250cfa3515754af9e5ff079b5de14871c60a00cb7f02fc688318dfca0996f",
+      "sha256": "05404ceb43455cbbc1c4c0976ac2720976d2764ae5f7a8698ea733887a3184f9",
+      "size": 220202,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libi/libisofs/libisofs6t64_1.5.6.pl01-1.1ubuntu2_amd64.deb",
+      "version": "1.5.6.pl01-1.1ubuntu2"
+    },
+    "libndctl6": {
+      "architecture": "amd64",
+      "cache_name": "libndctl6_77-2ubuntu2_amd64.deb",
+      "checked_regular_files": 2,
+      "copyright_file": "usr/share/doc/libndctl6/copyright",
+      "copyright_sha256": "08c91e2985450b08ec7bee049c0c1f897dfa60d94fc4dea65c0a9564f8b6d1f8",
+      "sha256": "4eab53588a8fa9e3192635e118c2d91bc069cde46a4a3785c77a0bb1ae001d02",
+      "size": 62750,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/n/ndctl/libndctl6_77-2ubuntu2_amd64.deb",
+      "version": "77-2ubuntu2"
+    },
+    "libnl-3-200": {
+      "architecture": "amd64",
+      "cache_name": "libnl-3-200_3.7.0-0.3build1.1_amd64.deb",
+      "checked_regular_files": 6,
+      "copyright_file": "usr/share/doc/libnl-3-200/copyright",
+      "copyright_sha256": "9a3730df4bb18c8be5fdce05b9223f9b152b6bf40f7e45319529830ecd413eb2",
+      "sha256": "15b3f61db753dc3db6f62f4259f8b822299343e500886776486612a13a2ed247",
+      "size": 55706,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libn/libnl3/libnl-3-200_3.7.0-0.3build1.1_amd64.deb",
+      "version": "3.7.0-0.3build1.1"
+    },
+    "libnl-route-3-200": {
+      "architecture": "amd64",
+      "cache_name": "libnl-route-3-200_3.7.0-0.3build1.1_amd64.deb",
+      "checked_regular_files": 2,
+      "copyright_file": "usr/share/doc/libnl-route-3-200/copyright",
+      "copyright_sha256": "9a3730df4bb18c8be5fdce05b9223f9b152b6bf40f7e45319529830ecd413eb2",
+      "sha256": "c9dbd29cb7fdcf1a0587726cbc5432a7d3e81242108dfcfa2dd6716c44c74d4d",
+      "size": 189094,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libn/libnl3/libnl-route-3-200_3.7.0-0.3build1.1_amd64.deb",
+      "version": "3.7.0-0.3build1.1"
+    },
+    "libnspr4": {
+      "architecture": "amd64",
+      "cache_name": "libnspr4_2%3a4.35-1.1build1_amd64.deb",
+      "checked_regular_files": 6,
+      "copyright_file": "usr/share/doc/libnspr4/copyright",
+      "copyright_sha256": "3c4fcc131809b2b6993513bfe4cf6f1ede391ec84f1d5ceca78fb75537b22452",
+      "sha256": "e579e72d091f6c7a13f5a756c31065b15aae5b81840d61b069355aa2283c07b4",
+      "size": 117398,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/n/nspr/libnspr4_4.35-1.1build1_amd64.deb",
+      "version": "2:4.35-1.1build1"
+    },
+    "libnss3": {
+      "architecture": "amd64",
+      "cache_name": "libnss3_2%3a3.98-1ubuntu0.3_amd64.deb",
+      "checked_regular_files": 16,
+      "copyright_file": "usr/share/doc/libnss3/copyright",
+      "copyright_sha256": "3f450f9453233852b3a469a36a897cc68fb87be3e8b3a5ba64f63a7904528408",
+      "sha256": "e11fdf8c09a068d0f0c3fd90ed971253dfed7227cc20d3d487fd615d4771f1bb",
+      "size": 1444912,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/n/nss/libnss3_3.98-1ubuntu0.3_amd64.deb",
+      "version": "2:3.98-1ubuntu0.3"
+    },
+    "libnuma1": {
+      "architecture": "amd64",
+      "cache_name": "libnuma1_2.0.18-1ubuntu0.24.04.1_amd64.deb",
+      "checked_regular_files": 3,
+      "copyright_file": "usr/share/doc/libnuma1/copyright",
+      "copyright_sha256": "179c34f5e56cd0b6b73dd7970a97357ee784e2236e8293826656c7ebb3bface7",
+      "sha256": "f333b8edf6f0b705c19f2a67008194df66f7aab0fa2350dc98510569a033ff29",
+      "size": 23396,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/n/numactl/libnuma1_2.0.18-1ubuntu0.24.04.1_amd64.deb",
+      "version": "2.0.18-1ubuntu0.24.04.1"
+    },
+    "libpcsclite1": {
+      "architecture": "amd64",
+      "cache_name": "libpcsclite1_2.0.3-1build1_amd64.deb",
+      "checked_regular_files": 3,
+      "copyright_file": "usr/share/doc/libpcsclite1/copyright",
+      "copyright_sha256": "3245222c0cd2ce1e1597bb91491c26b8b882cc7541da2a69e8a8e870883454c2",
+      "sha256": "703bacc9204a7ecc24486ac8c96d15d0b9e2c91c385388e132ad4fd8f56f035a",
+      "size": 21432,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/p/pcsc-lite/libpcsclite1_2.0.3-1build1_amd64.deb",
+      "version": "2.0.3-1build1"
+    },
+    "libpmem1": {
+      "architecture": "amd64",
+      "cache_name": "libpmem1_1.13.1-1.1ubuntu2_amd64.deb",
+      "checked_regular_files": 5,
+      "copyright_file": "usr/share/doc/libpmem1/copyright",
+      "copyright_sha256": "4e2aa16625fe2896dd1bf091a3f14849f7cdad0e3d9768aaab0c127670824eb0",
+      "sha256": "8f1be1cc834a98f0cf5c0950153f7f939a0c2c92095e98cd7bb40c752c545c1b",
+      "size": 84760,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/p/pmdk/libpmem1_1.13.1-1.1ubuntu2_amd64.deb",
+      "version": "1.13.1-1.1ubuntu2"
+    },
+    "libpython3.12-minimal": {
+      "architecture": "amd64",
+      "cache_name": "libpython3.12-minimal_3.12.3-1ubuntu0.19_amd64.deb",
+      "checked_regular_files": 283,
+      "copyright_file": "usr/share/doc/libpython3.12-minimal/copyright",
+      "copyright_sha256": "f1cbf908e1daa8789b389fdcf17811ed36b675d736b39a103591399861350382",
+      "sha256": "f2dbc60ff8cbc3a6b956c0b2f5c43cc5138294e3859ad435dd926bb2064b0a2f",
+      "size": 845298,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/p/python3.12/libpython3.12-minimal_3.12.3-1ubuntu0.19_amd64.deb",
+      "version": "3.12.3-1ubuntu0.19"
+    },
+    "libpython3.12-stdlib": {
+      "architecture": "amd64",
+      "cache_name": "libpython3.12-stdlib_3.12.3-1ubuntu0.19_amd64.deb",
+      "checked_regular_files": 346,
+      "copyright_file": "usr/share/doc/libpython3.12-minimal/copyright",
+      "copyright_sha256": "f1cbf908e1daa8789b389fdcf17811ed36b675d736b39a103591399861350382",
+      "sha256": "0c5aba8692e8c0367f0a9fa3ac47715771f078e6c82e4da1e8813fa4968958f4",
+      "size": 2072858,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/p/python3.12/libpython3.12-stdlib_3.12.3-1ubuntu0.19_amd64.deb",
+      "version": "3.12.3-1ubuntu0.19"
+    },
+    "librdmacm1t64": {
+      "architecture": "amd64",
+      "cache_name": "librdmacm1t64_50.0-2ubuntu0.2_amd64.deb",
+      "checked_regular_files": 5,
+      "copyright_file": "usr/share/doc/librdmacm1t64/copyright",
+      "copyright_sha256": "37f80110080a724e03aa331779884c00860d8a0033cd7ca47030dd0f17794b4b",
+      "sha256": "7b7cc2fa16564bf301751b43d05d16f0846288b080d9a25a92a691d0df33fc68",
+      "size": 70698,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/r/rdma-core/librdmacm1t64_50.0-2ubuntu0.2_amd64.deb",
+      "version": "50.0-2ubuntu0.2"
+    },
+    "libslirp0": {
+      "architecture": "amd64",
+      "cache_name": "libslirp0_4.7.0-1ubuntu3.1_amd64.deb",
+      "checked_regular_files": 3,
+      "copyright_file": "usr/share/doc/libslirp0/copyright",
+      "copyright_sha256": "72bbbaf2539f2ad3a568da80758a6417b119bee5b19b988f8d99e2b3b80ae4a3",
+      "sha256": "4efa2d1c509de4d10fe965e86a3d864bf542996caf476d9111fd882c73857164",
+      "size": 63830,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libs/libslirp/libslirp0_4.7.0-1ubuntu3.1_amd64.deb",
+      "version": "4.7.0-1ubuntu3.1"
+    },
+    "liburing2": {
+      "architecture": "amd64",
+      "cache_name": "liburing2_2.5-1build1_amd64.deb",
+      "checked_regular_files": 4,
+      "copyright_file": "usr/share/doc/liburing2/copyright",
+      "copyright_sha256": "fde2e550a181c59b9f0dfba1ddd81f5f0eb639670645b822faa44cbbc62743aa",
+      "sha256": "c2aef62accee92a06263c3ad4ef46132c13e409b54296c44792a20491830a7b0",
+      "size": 21092,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libu/liburing/liburing2_2.5-1build1_amd64.deb",
+      "version": "2.5-1build1"
+    },
+    "libusb-1.0-0": {
+      "architecture": "amd64",
+      "cache_name": "libusb-1.0-0_2%3a1.0.27-1_amd64.deb",
+      "checked_regular_files": 4,
+      "copyright_file": "usr/share/doc/libusb-1.0-0/copyright",
+      "copyright_sha256": "22184ce520ea729f24fb9ec9ee0849c9c7c6828cb796fe2cd174a480ce806420",
+      "sha256": "d59e679a82ee2b724c556397e831e879936adbe8a007705872b65a5e1ec887b5",
+      "size": 54008,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libu/libusb-1.0/libusb-1.0-0_1.0.27-1_amd64.deb",
+      "version": "2:1.0.27-1"
+    },
+    "libusbredirparser1t64": {
+      "architecture": "amd64",
+      "cache_name": "libusbredirparser1t64_0.13.0-2.1build1_amd64.deb",
+      "checked_regular_files": 4,
+      "copyright_file": "usr/share/doc/libusbredirparser1t64/copyright",
+      "copyright_sha256": "11d73c71dc3ae6149c2dbc01956c7b751dbccac67d2fee121e899a16f00e9188",
+      "sha256": "78be9176f05512bcac369fcada499686b1dd34320965d27e3405c7aacbc4e461",
+      "size": 16508,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/u/usbredir/libusbredirparser1t64_0.13.0-2.1build1_amd64.deb",
+      "version": "0.13.0-2.1build1"
+    },
+    "ovmf": {
+      "architecture": "all",
+      "cache_name": "ovmf_2024.02-2ubuntu0.10_all.deb",
+      "checked_regular_files": 19,
+      "copyright_file": "usr/share/doc/ovmf/copyright",
+      "copyright_sha256": "0169b5aef666c83efdb7cedab33425a9c17b4937d2cdbd053e87eedd9aa4b645",
+      "sha256": "78a6a3a4ffa666f1cb25e9069e4ec9270b5ceac7987b6eefc2674bd3f58a1473",
+      "size": 5188306,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/e/edk2/ovmf_2024.02-2ubuntu0.10_all.deb",
+      "version": "2024.02-2ubuntu0.10"
+    },
+    "python3.12": {
+      "architecture": "amd64",
+      "cache_name": "python3.12_3.12.3-1ubuntu0.19_amd64.deb",
+      "checked_regular_files": 15,
+      "copyright_file": "usr/share/doc/python3.12/copyright",
+      "copyright_sha256": "f1cbf908e1daa8789b389fdcf17811ed36b675d736b39a103591399861350382",
+      "sha256": "c24a9c2ad1185acaaec0850920d8c99c15180bda1d61c7f70144c3533060e5a4",
+      "size": 650714,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/p/python3.12/python3.12_3.12.3-1ubuntu0.19_amd64.deb",
+      "version": "3.12.3-1ubuntu0.19"
+    },
+    "python3.12-minimal": {
+      "architecture": "amd64",
+      "cache_name": "python3.12-minimal_3.12.3-1ubuntu0.19_amd64.deb",
+      "checked_regular_files": 7,
+      "copyright_file": "usr/share/doc/python3.12-minimal/copyright",
+      "copyright_sha256": "f1cbf908e1daa8789b389fdcf17811ed36b675d736b39a103591399861350382",
+      "sha256": "88a2a37ce8d1d0bbf3a55728ece8c93b79542b9cbcac267a5431d766075498cd",
+      "size": 2333698,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/p/python3.12/python3.12-minimal_3.12.3-1ubuntu0.19_amd64.deb",
+      "version": "3.12.3-1ubuntu0.19"
+    },
+    "qemu-system-common": {
+      "architecture": "amd64",
+      "cache_name": "qemu-system-common_1%3a8.2.2+ds-0ubuntu1.20_amd64.deb",
+      "checked_regular_files": 160,
+      "copyright_file": "usr/share/doc/qemu-system-common/copyright",
+      "copyright_sha256": "38ed9e4ca12a9c52ff69079d7098672b2c9eb5a1f728cae402b57b268ec49767",
+      "sha256": "829158405b08173620ab323508815310d130eb3627b21eb1941dc4be6b24e9ec",
+      "size": 1255498,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/q/qemu/qemu-system-common_8.2.2%2bds-0ubuntu1.20_amd64.deb",
+      "version": "1:8.2.2+ds-0ubuntu1.20"
+    },
+    "qemu-system-data": {
+      "architecture": "all",
+      "cache_name": "qemu-system-data_1%3a8.2.2+ds-0ubuntu1.20_all.deb",
+      "checked_regular_files": 104,
+      "copyright_file": "usr/share/doc/qemu-system-data/copyright",
+      "copyright_sha256": "38ed9e4ca12a9c52ff69079d7098672b2c9eb5a1f728cae402b57b268ec49767",
+      "sha256": "8ab5e5d7d35b9babe2661b7b02cf52ba3c97c7a389aeae938b952cdaf12a227b",
+      "size": 1796850,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/q/qemu/qemu-system-data_8.2.2%2bds-0ubuntu1.20_all.deb",
+      "version": "1:8.2.2+ds-0ubuntu1.20"
+    },
+    "qemu-system-x86": {
+      "architecture": "amd64",
+      "cache_name": "qemu-system-x86_1%3a8.2.2+ds-0ubuntu1.20_amd64.deb",
+      "checked_regular_files": 9,
+      "copyright_file": "usr/share/doc/qemu-system-common/copyright",
+      "copyright_sha256": "38ed9e4ca12a9c52ff69079d7098672b2c9eb5a1f728cae402b57b268ec49767",
+      "sha256": "bb68e70dd706a929e517d6439a4b330728f4e48aec5a100a8d6fd8eebf102a9e",
+      "size": 11216874,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/q/qemu/qemu-system-x86_8.2.2%2bds-0ubuntu1.20_amd64.deb",
+      "version": "1:8.2.2+ds-0ubuntu1.20"
+    },
+    "seabios": {
+      "architecture": "all",
+      "cache_name": "seabios_1.16.3-2_all.deb",
+      "checked_regular_files": 15,
+      "copyright_file": "usr/share/doc/seabios/copyright",
+      "copyright_sha256": "58b417317de591441140835ec61a35518441e465e2149aa8580a46e2ac6c18a7",
+      "sha256": "cac4e59a66c834d19cae751c22ab3a0391c22f78010fd11aa2e3fe630e6bc0e0",
+      "size": 174648,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/s/seabios/seabios_1.16.3-2_all.deb",
+      "version": "1.16.3-2"
+    },
+    "xorriso": {
+      "architecture": "amd64",
+      "cache_name": "xorriso_1%3a1.5.6-1.1ubuntu3_amd64.deb",
+      "checked_regular_files": 10,
+      "copyright_file": "usr/share/doc/xorriso/copyright",
+      "copyright_sha256": "6a0d5bcd8280fa0b5da982b8619cee268e33c8b2f9b5440273705d587c637606",
+      "sha256": "7a0644fc4bc269d22ce8d27bd39e14b5849b532097265161938a9b216468f84d",
+      "size": 297344,
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libi/libisoburn/xorriso_1.5.6-1.1ubuntu3_amd64.deb",
+      "version": "1:1.5.6-1.1ubuntu3"
+    }
+  },
+  "releases": {
+    "noble": {
+      "date": "Thu, 25 Apr 2024 15:10:33 UTC",
+      "sha256": "cdb2f31d809f589719a53c6ad15f255b27569c4059542ada282aaa21b8e164b0"
+    },
+    "noble-security": {
+      "date": "Mon, 28 Dec 2026 13:30:21 UTC",
+      "sha256": "efe86c00d863284d2ec79845bf1905e286f26df5b2fc76d768b6c4d2a6420b64"
+    },
+    "noble-updates": {
+      "date": "Mon, 28 Dec 2026 16:04:22 UTC",
+      "sha256": "66b271ae8e381518fc22138b927e0146f5d4694a65aa510c305abe403fdd969e"
+    }
+  }
+}

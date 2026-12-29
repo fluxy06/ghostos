@@ -1,0 +1,251 @@
+{
+  "components": {
+    "git": {
+      "files": {
+        "ubuntu-20261228/usr/bin/git": "2aec6b5c6b431d8d8dee3ef02158dc01547392f57c6255a27c6d77ecacd2308a",
+        "ubuntu-20261228/usr/lib/git-core/git": "2aec6b5c6b431d8d8dee3ef02158dc01547392f57c6255a27c6d77ecacd2308a",
+        "ubuntu-20261228/usr/share/doc/git/copyright": "e7efbd67e2dac6d950e4607b541778a610561ec77562b8b0a9704a7a3fcbc39c"
+      },
+      "pin": "1:2.43.0-1ubuntu7.5",
+      "source": "https://archive.ubuntu.com/ubuntu/pool/main/g/git/git_2.43.0-1ubuntu7.5_amd64.deb",
+      "source_sha256": "ed3a35ddf6bc131de8153dcbb66ffacb62285504d4fbb9ee8f6ef0507b71b77e"
+    },
+    "limine": {
+      "files": {
+        "limine/3RDPARTY.md": "bb4be1781472aa50442dbe6ec24ed644ee60308deeda04396d62104093a8e708",
+        "limine/BOOTX64.EFI": "b44200c2eea9016fbe4df96b532a2f76dcd46401ea41c381cb9e9b965052b75c",
+        "limine/LICENSE": "f174b8ff78f6f8982a1fc992668f8486eb8cf598f6938923c22e9bb50f8338a8",
+        "limine/limine-uefi-cd.bin": "ecd9199693cd27a5eb173100c87f45b93434d4ac6ee42d62f77b03b735c061b3"
+      },
+      "pin": "v12.12.0",
+      "source": "https://github.com/Limine-Bootloader/Limine/releases/download/v12.12.0/limine-binary.tar.xz",
+      "source_sha256": "112c67884dcd7c9d3c2305fa039776915ac1bd7d3eb971cb3e744ebb9218ad30"
+    },
+    "limine-protocol": {
+      "files": {
+        "limine/protocol/LICENSE": "e2b1c35814afb22acbddf7ff567d2b05a467e503628ffea62752bc1f3fa2595c",
+        "limine/protocol/PROTOCOL.md": "3e702cd9dbfa2ead76eab5b34479fbc507b031d599b56fb5eb1db743cfd08f68",
+        "limine/protocol/include/limine.h": "bd2fa78d45353725952d7f9bd1fec17e3e19e4721af95f961d4d6b9285a1ffeb"
+      },
+      "pin": "877c2d4c50e170575f8b8e7fbf7b8fa89b1dc157",
+      "source": "https://raw.githubusercontent.com/Limine-Bootloader/limine-protocol/877c2d4c50e170575f8b8e7fbf7b8fa89b1dc157/include/limine.h",
+      "source_sha256": "bd2fa78d45353725952d7f9bd1fec17e3e19e4721af95f961d4d6b9285a1ffeb"
+    },
+    "ovmf-code": {
+      "files": {
+        "ubuntu-20261228/usr/share/OVMF/OVMF_CODE_4M.fd": "ad23261d43116abc3747d59a7837fbf578c9586a8993f4eeba064cd07eccb083",
+        "ubuntu-20261228/usr/share/doc/ovmf/copyright": "0169b5aef666c83efdb7cedab33425a9c17b4937d2cdbd053e87eedd9aa4b645"
+      },
+      "pin": "2024.02-2ubuntu0.10",
+      "source": "https://archive.ubuntu.com/ubuntu/pool/main/e/edk2/ovmf_2024.02-2ubuntu0.10_all.deb",
+      "source_sha256": "78a6a3a4ffa666f1cb25e9069e4ec9270b5ceac7987b6eefc2674bd3f58a1473"
+    },
+    "ovmf-vars": {
+      "files": {
+        "ubuntu-20261228/usr/share/OVMF/OVMF_VARS_4M.fd": "5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e",
+        "ubuntu-20261228/usr/share/doc/ovmf/copyright": "0169b5aef666c83efdb7cedab33425a9c17b4937d2cdbd053e87eedd9aa4b645"
+      },
+      "pin": "2024.02-2ubuntu0.10",
+      "source": "https://archive.ubuntu.com/ubuntu/pool/main/e/edk2/ovmf_2024.02-2ubuntu0.10_all.deb",
+      "source_sha256": "78a6a3a4ffa666f1cb25e9069e4ec9270b5ceac7987b6eefc2674bd3f58a1473"
+    },
+    "python": {
+      "files": {
+        "ubuntu-20261228/usr/bin/python3.12": "665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a",
+        "ubuntu-20261228/usr/lib/python3.12/unittest/__init__.py": "32ed48385c0377bc2900a76e9a6acc3705aeef402c72de8554b3c637420506f0",
+        "ubuntu-20261228/usr/share/doc/python3.12-minimal/copyright": "f1cbf908e1daa8789b389fdcf17811ed36b675d736b39a103591399861350382"
+      },
+      "pin": "3.12.3-1ubuntu0.19",
+      "source": "https://archive.ubuntu.com/ubuntu/pool/main/p/python3.12/python3.12-minimal_3.12.3-1ubuntu0.19_amd64.deb",
+      "source_sha256": "88a2a37ce8d1d0bbf3a55728ece8c93b79542b9cbcac267a5431d766075498cd"
+    },
+    "qemu": {
+      "files": {
+        "ubuntu-20261228/usr/bin/qemu-system-x86_64": "774bfda7b6e41beece5b3abff3568b08b268e0df126eb3b301c1d533a25f2510",
+        "ubuntu-20261228/usr/lib/x86_64-linux-gnu/qemu/accel-tcg-x86_64.so": "051ed54378891bfe91a0a0aaf40caaf853f63bb8e7365cb6082224379756f2ec",
+        "ubuntu-20261228/usr/share/doc/qemu-system-common/copyright": "38ed9e4ca12a9c52ff69079d7098672b2c9eb5a1f728cae402b57b268ec49767",
+        "ubuntu-20261228/usr/share/qemu/kvmvapic.bin": "8bbe341af0ab06c3008d65b29fb961f21f63a1419297dd4db80632261046cd98"
+      },
+      "pin": "1:8.2.2+ds-0ubuntu1.20",
+      "source": "https://archive.ubuntu.com/ubuntu/pool/main/q/qemu/qemu-system-x86_8.2.2%2bds-0ubuntu1.20_amd64.deb",
+      "source_sha256": "bb68e70dd706a929e517d6439a4b330728f4e48aec5a100a8d6fd8eebf102a9e"
+    },
+    "rust-core": {
+      "files": {
+        "rust-1.101.0/lib/rustlib/x86_64-unknown-none/lib/libcompiler_builtins-c0f1ebb40749349b.rlib": "84b41ec68ed22e1dcf73d5d948eafc3ea9f3e9fdd2eaa4e3d3f6168a517217f8",
+        "rust-1.101.0/lib/rustlib/x86_64-unknown-none/lib/libcore-d9992bd94bcdbf98.rlib": "a3f6939c12db3a78569cacaeedc924fe20a96d4ebc14443377a480f442d92945",
+        "rust-1.101.0/share/doc/ghostos-provenance/rust-std-x86_64-unknown-none/COPYRIGHT": "172020dbfd5b53a226dfde77616190a48dcff519b0bc0e6deb91a8450782c4af",
+        "rust-1.101.0/share/doc/ghostos-provenance/rust-std-x86_64-unknown-none/LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "rust-1.101.0/share/doc/ghostos-provenance/rust-std-x86_64-unknown-none/LICENSE-MIT": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1"
+      },
+      "pin": "1.101.0",
+      "source": "https://static.rust-lang.org/dist/2026-12-24/rust-std-1.101.0-x86_64-unknown-none.tar.xz",
+      "source_sha256": "1eb55234ab47efbe0cdf2e26d428b8206bb7ec03b8a2f05cc3f276014b49e4a5"
+    },
+    "rust-toolchain": {
+      "files": {
+        "rust-1.101.0/bin/cargo": "94932ba64f36893d35c9045b92e0e2412dd99f2d088af9398e5e44bbb347278b",
+        "rust-1.101.0/bin/rustc": "f7e796f38a878f4be6f05a8cea03f77e5eee535c0a0746589d6f93d1a534526b",
+        "rust-1.101.0/lib/rustlib/x86_64-unknown-linux-gnu/bin/rust-lld": "7fa817a10335ee7ab49d5fef9805794fb4734eb89c72062dbab970c3bfc1b5d8",
+        "rust-1.101.0/share/doc/ghostos-provenance/rustc/COPYRIGHT": "172020dbfd5b53a226dfde77616190a48dcff519b0bc0e6deb91a8450782c4af",
+        "rust-1.101.0/share/doc/ghostos-provenance/rustc/LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "rust-1.101.0/share/doc/ghostos-provenance/rustc/LICENSE-MIT": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1"
+      },
+      "pin": "1.101.0",
+      "source": "https://static.rust-lang.org/dist/2026-12-24/rustc-1.101.0-x86_64-unknown-linux-gnu.tar.xz",
+      "source_sha256": "e4b015cbd2cc8abd44ab79e97f813e9f6053069ef1cb3093829d2f25e1a6baed"
+    },
+    "xorriso": {
+      "files": {
+        "ubuntu-20261228/usr/bin/xorriso": "c66a5be11a674e97ed8983af520eae8fad900b47d104c92bc63e5cf254391922",
+        "ubuntu-20261228/usr/share/doc/xorriso/copyright": "6a0d5bcd8280fa0b5da982b8619cee268e33c8b2f9b5440273705d587c637606"
+      },
+      "pin": "1:1.5.6-1.1ubuntu3",
+      "source": "https://archive.ubuntu.com/ubuntu/pool/main/libi/libisoburn/xorriso_1.5.6-1.1ubuntu3_amd64.deb",
+      "source_sha256": "7a0644fc4bc269d22ce8d27bd39e14b5849b532097265161938a9b216468f84d"
+    }
+  },
+  "limine_archive": {
+    "archive_bytes": 936484,
+    "archive_gpgv": {
+      "date": "2026-12-16",
+      "exit": 0,
+      "signer": "05D29860D0A0668AAEFB9D691F3C021BECA23821"
+    },
+    "commit": "6fc3a9586270de622bf92391b031f7767ee9cd84",
+    "embedded_efi": {
+      "BOOTAA64.EFI": "1b91a27b66deadf48f31b43596b8a925afdab69a6476fee3ed1797421275b3f5",
+      "BOOTIA32.EFI": "8201449d72043cd60ddbb961acd57f6f722a4a02c2dd7e8f33ebb6a9f094a36b",
+      "BOOTLOONGARCH64.EFI": "8c906215d5bed3060bbd715741dc80f5f43512354cbfea023ad27edaa6ccaefc",
+      "BOOTRISCV64.EFI": "071792fef998be0abd8fd3fddfe5ed071f3ec93303e11f186faab1266eceb7b2",
+      "BOOTX64.EFI": "b44200c2eea9016fbe4df96b532a2f76dcd46401ea41c381cb9e9b965052b75c"
+    },
+    "files": {
+      "3RDPARTY.md": {
+        "git_blob": "0f4801616915b3d45a85f503429066f57854c29f",
+        "sha256": "bb4be1781472aa50442dbe6ec24ed644ee60308deeda04396d62104093a8e708",
+        "url": "https://raw.githubusercontent.com/Limine-Bootloader/Limine/6fc3a9586270de622bf92391b031f7767ee9cd84/3RDPARTY.md"
+      },
+      "AUTHORS.md": {
+        "git_blob": "83544082d136134844614905fc0f510ebdd42a65",
+        "sha256": "ab42b743a4cb71a597da0b55de4d22da18fa12edec2e5a19e67e79a1f69f2576",
+        "url": "https://raw.githubusercontent.com/Limine-Bootloader/Limine/6fc3a9586270de622bf92391b031f7767ee9cd84/AUTHORS.md"
+      },
+      "COPYING": {
+        "git_blob": "a59751f998ce46bf9815cb9fffc3fe06b47d85d6",
+        "sha256": "f174b8ff78f6f8982a1fc992668f8486eb8cf598f6938923c22e9bb50f8338a8",
+        "url": "https://raw.githubusercontent.com/Limine-Bootloader/Limine/6fc3a9586270de622bf92391b031f7767ee9cd84/COPYING"
+      },
+      "USAGE.md": {
+        "git_blob": "60bf9eb31fd23a25a1d848eb44316fd3333f3df3",
+        "sha256": "fb747a64d64734334901c6eae05547fb41ceb8e60324095bf19603151b992303",
+        "url": "https://raw.githubusercontent.com/Limine-Bootloader/Limine/6fc3a9586270de622bf92391b031f7767ee9cd84/USAGE.md"
+      }
+    },
+    "gpgv": {
+      "date": "2026-12-16",
+      "exit": 0,
+      "signer": "05D29860D0A0668AAEFB9D691F3C021BECA23821"
+    },
+    "license": "LICENSE",
+    "notice_scope": "Retain both LICENSE and 3RDPARTY.md with binaries. Bundled third-party licenses are separate; no shipping review.",
+    "notices": "3RDPARTY.md",
+    "payload": "PE32+ x86_64 EFI application; FAT12 optical image EFI/BOOT/BOOTX64.EFI matches standalone file byte-for-byte; five EFI binaries embedded",
+    "sha256": "112c67884dcd7c9d3c2305fa039776915ac1bd7d3eb971cb3e744ebb9218ad30",
+    "signature_sha256": "8ec34a24c024e93f46ffa7b44c240253b4c3c4a4d950c8da49be08e144c0542b",
+    "spdx": "BSD-2-Clause",
+    "tag": "v12.12.0",
+    "tree_sha1": "24403bb1e4c605d20f80c0563068500db0850f01",
+    "url": "https://github.com/Limine-Bootloader/Limine/releases/download/v12.12.0/limine-binary.tar.xz"
+  },
+  "limine_signer": "05D29860D0A0668AAEFB9D691F3C021BECA23821",
+  "protocol": {
+    "base_revision": 6,
+    "commit": "877c2d4c50e170575f8b8e7fbf7b8fa89b1dc157",
+    "files": {
+      "LICENSE": {
+        "git_blob": "0d5c2a7e5a5d5b130cb289ce59c28c6de42c6413",
+        "sha256": "e2b1c35814afb22acbddf7ff567d2b05a467e503628ffea62752bc1f3fa2595c",
+        "url": "https://raw.githubusercontent.com/Limine-Bootloader/limine-protocol/877c2d4c50e170575f8b8e7fbf7b8fa89b1dc157/LICENSE"
+      },
+      "PROTOCOL.md": {
+        "git_blob": "8534e2d63f3a7cca39623c56ba9ccc359236cb8b",
+        "sha256": "3e702cd9dbfa2ead76eab5b34479fbc507b031d599b56fb5eb1db743cfd08f68",
+        "url": "https://raw.githubusercontent.com/Limine-Bootloader/limine-protocol/877c2d4c50e170575f8b8e7fbf7b8fa89b1dc157/PROTOCOL.md"
+      },
+      "README.md": {
+        "git_blob": "4ce48f56bb487b8297e2d8ce7101e1cea6af0cd0",
+        "sha256": "398a402f3eb40a05661386ba70fe2162a6632b797eca21ebcc01a934f137a5c1",
+        "url": "https://raw.githubusercontent.com/Limine-Bootloader/limine-protocol/877c2d4c50e170575f8b8e7fbf7b8fa89b1dc157/README.md"
+      },
+      "include/limine.h": {
+        "git_blob": "7fc9df9f358cf98f5f5a97e7c6daa5a9054df015",
+        "sha256": "bd2fa78d45353725952d7f9bd1fec17e3e19e4721af95f961d4d6b9285a1ffeb",
+        "url": "https://raw.githubusercontent.com/Limine-Bootloader/limine-protocol/877c2d4c50e170575f8b8e7fbf7b8fa89b1dc157/include/limine.h"
+      }
+    },
+    "gpgv": {
+      "date": "2026-11-14",
+      "exit": 0,
+      "signer": "05D29860D0A0668AAEFB9D691F3C021BECA23821"
+    },
+    "license": "protocol/LICENSE",
+    "scope": "Header and specification snapshot only; no language bindings, compile test, guest handoff or ABI freeze.",
+    "spdx": "0BSD",
+    "tree_sha1": "1e533ef0b6a0d6c83c9505df94cb1fee87c3a7e1"
+  },
+  "rust_archives": {
+    "cargo": {
+      "bytes": 10823024,
+      "pin": "1.101.0",
+      "sha256": "3e345d27736d3fd84da125f6d9023c493bceaa3a8a6d5007cb3988a28fbca20e",
+      "url": "https://static.rust-lang.org/dist/2026-12-24/cargo-1.101.0-x86_64-unknown-linux-gnu.tar.xz"
+    },
+    "rust-std-x86_64-unknown-linux-gnu": {
+      "bytes": 31844388,
+      "pin": "1.101.0",
+      "sha256": "6114df92459b012144a6cdefd7779549344a115cb145d55541a51cba7719b3b4",
+      "url": "https://static.rust-lang.org/dist/2026-12-24/rust-std-1.101.0-x86_64-unknown-linux-gnu.tar.xz"
+    },
+    "rust-std-x86_64-unknown-none": {
+      "bytes": 16091812,
+      "pin": "1.101.0",
+      "sha256": "1eb55234ab47efbe0cdf2e26d428b8206bb7ec03b8a2f05cc3f276014b49e4a5",
+      "url": "https://static.rust-lang.org/dist/2026-12-24/rust-std-1.101.0-x86_64-unknown-none.tar.xz"
+    },
+    "rustc": {
+      "bytes": 84501412,
+      "pin": "1.101.0",
+      "sha256": "e4b015cbd2cc8abd44ab79e97f813e9f6053069ef1cb3093829d2f25e1a6baed",
+      "url": "https://static.rust-lang.org/dist/2026-12-24/rustc-1.101.0-x86_64-unknown-linux-gnu.tar.xz"
+    }
+  },
+  "rust_manifest": {
+    "key_cross_check": "https://raw.githubusercontent.com/rust-lang/rustup/976d72a1920a0266936320afc63b5e651888359f/src/rust-key.pgp.ascii",
+    "release_key_sha256": "e54b09a439647e006b4831eec9785cbaaf3e07ab371c3a6ee6a68e1bdb9fbc6b",
+    "release_key_url": "https://static.rust-lang.org/rust-key.gpg.ascii",
+    "sha256": "b750ac42a1da37e4f7cb272b27926dccfd7832a5c502ec5706a4bb9c6e1f441f",
+    "signature_sha256": "a0635de7a23d71abe3b30412acaa44a56f0e36ee1444c15a0e110fbaa2ba1425",
+    "signature_status": "gpgv VALIDSIG",
+    "signature_url": "https://static.rust-lang.org/dist/channel-rust-1.101.0.toml.asc",
+    "signer": "108F66205EAEB0AAA8DD5E1C85AB96E6FA1BE5FE",
+    "url": "https://static.rust-lang.org/dist/channel-rust-1.101.0.toml"
+  },
+  "schema": 1,
+  "scope": "WSL2 local development only. No redistribution/boot approval.",
+  "trees": {
+    "limine": {
+      "entries": 8,
+      "sha256": "fe753aea0e6e672cc2748361b06bb4f0bc006dc02458245c7d103c57b623a6be"
+    },
+    "rust-1.101.0": {
+      "entries": 178,
+      "sha256": "4af2b6d9be82a3c70f831121b4757bbd566ba3c617d9f6dff157f84dea1e87f5"
+    },
+    "ubuntu-20261228": {
+      "entries": 2263,
+      "sha256": "604936916ef69a09e06723a534f7d4022177fbadeb764b22a0117b697a5d701b"
+    }
+  },
+  "ubuntu_index_sha256": "8d70e07848f10d13f96e4c9290b5eb26fcb62ff73c88de7415adeaf82a369f9c"
+}
