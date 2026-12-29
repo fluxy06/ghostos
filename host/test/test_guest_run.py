@@ -8,15 +8,20 @@ import unittest
 from unittest.mock import Mock, patch
 
 import guest_run as guest
+import build_identity
 
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-RECORD = {"commit": "a" * 40, "build_id": "b" * 64,
+FIELDS = {key: sha(key.encode()) for key in build_identity.INPUTS}
+FIELDS["test_mode"] = sha(b"normal")
+IDENT = build_identity.identify("a" * 40, FIELDS)
+RECORD = {"commit": IDENT.commit, "build_id": IDENT.build_id, "mode": "normal",
+          "lock_sha256": guest.m0.digest(guest.m0.LOCK),
           "iso_sha256": sha(b"media"), "elf_sha256": sha(b"kernel")}
-LINE = ("BOOT_OK " + "a" * 40 + " " + "b" * 64 + "\n").encode()
+LINE = f"BOOT_OK {IDENT.commit} {IDENT.build_id}\n".encode()
 
 
 class ColdBootTests(unittest.TestCase):
@@ -27,6 +32,7 @@ class ColdBootTests(unittest.TestCase):
         self.out = self.root / "evidence"
         self.manifest = self.root / "build.json"
         self.manifest.write_text(json.dumps(RECORD))
+        (self.root / "inputs.txt").write_bytes(IDENT.manifest)
         self.iso = self.root / "ghostos.iso"
         self.iso.write_bytes(b"media")
         (self.root / "kernel.elf").write_bytes(b"kernel")
@@ -51,6 +57,19 @@ class ColdBootTests(unittest.TestCase):
     def series(self, fake, trials=1, no_media=False):
         with patch.object(guest, "capture", side_effect=fake):
             return guest.run_series(self.manifest, self.out, self.lock, trials, no_media, 10)
+
+    def test_reject_inconsistent_but_well_formed_record(self):
+        for key, value in (("commit", "d" * 40), ("build_id", "e" * 64),
+                           ("mode", "panic-test"), ("lock_sha256", "9" * 64)):
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                self.manifest.write_text(json.dumps({**RECORD, key: value}))
+                self.series([])
+        self.assertFalse(self.out.exists())
+
+    def test_reject_duplicate_input_even_if_unchanged(self):
+        (self.root / "inputs.txt").write_bytes(IDENT.manifest * 2)
+        with self.assertRaisesRegex(ValueError, "duplicate key"):
+            self.series([])
 
     def test_isolated_profile_for_live_com1(self):
         args = guest.guest_args(self.root, False)
@@ -102,7 +121,7 @@ class ColdBootTests(unittest.TestCase):
         self.assertIn("ISO", result["failures"][0]["reason"])
 
     def test_stops_at_first_bad_id_no_retry(self):
-        result = self.series([guest.Result(serial=LINE.replace(b"b", b"c"), exit_code=33,
+        result = self.series([guest.Result(serial=LINE.replace(IDENT.build_id.encode(), b"c" * 64), exit_code=33,
                                            elapsed_ns=20)], trials=20)
         self.assertFalse(result["ok"])
         self.assertEqual(result["boot_successes"], 0)

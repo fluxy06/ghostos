@@ -203,19 +203,38 @@ def trial(directory, bundle, record, lock, no_media, timeout):
     return info
 
 
-def run_series(manifest, out, lock, trials, no_media, timeout):
-    m0.require(trials in (1, 20) and (not no_media or trials == 1), "invalid series")
-    m0.require(1 <= timeout <= 60, "timeout outside 1..60 seconds")
+def check_manifest(manifest, trials):
+    """Check that the host package matches the canonical input record and tool lock."""
+    import build_identity
+    from hashlib import sha256
     record = m0.load(trusted_file(manifest))
-    m0.require(isinstance(record, dict), "invalid build record")
+    m0.require(isinstance(record, dict) and record["lock_sha256"] == m0.digest(m0.LOCK),
+               "manifest does not match local tool lock")
     for field in ("commit", "build_id", "iso_sha256", "elf_sha256"):
         width = 40 if field == "commit" else 64
         value = record.get(field)
         m0.require(type(value) is str and re.fullmatch("[0-9a-f]{%d}" % width, value)
                    and value != "0" * width, f"invalid {field}")
-    bundle = manifest.parent
-    m0.require(m0.digest(trusted_file(bundle / "kernel.elf")) == record["elf_sha256"],
+    mode = record["mode"]
+    m0.require(mode in ("normal", "panic-test", "bad-map-test", "silent-test", "hang-test")
+               and (trials != 20 or mode == "normal"), "invalid series mode")
+    raw = trusted_file(manifest.parent / "inputs.txt").read_bytes()
+    fields = m0.inventory.unique_object(line.split("=", 1) for line in raw.decode("ascii").splitlines())
+    fields.pop("source_commit")
+    ident = build_identity.identify(record["commit"], fields)
+    m0.require(ident.manifest == raw and ident.build_id == record["build_id"]
+               and fields["test_mode"] == sha256(mode.encode("ascii")).hexdigest(),
+               "inconsistent input manifest")
+    m0.require(m0.digest(trusted_file(manifest.parent / "kernel.elf")) == record["elf_sha256"],
                "ELF hash mismatch")
+    return record
+
+
+def run_series(manifest, out, lock, trials, no_media, timeout):
+    m0.require(trials in (1, 20) and (not no_media or trials == 1), "invalid series")
+    m0.require(1 <= timeout <= 60, "timeout outside 1..60 seconds")
+    record = check_manifest(manifest, trials)
+    bundle = manifest.parent
     out.mkdir(parents=True, exist_ok=False)
     save(out / "build.json", record)
     summary = {"requested": trials, "no_media": no_media, "boot_successes": 0,

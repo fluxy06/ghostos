@@ -1,34 +1,37 @@
-# GhostOS | private local kickoff
+# GhostOS | private M0 experiment
 
-Independent desktop OS, internal codename. **No kernel build, guest trial or model inference yet.** See [scope](docs/CONTRACT.md), [terms](GLOSSARY.md), [M0 profile](docs/api/m0-boot.md), [M1 sketch](docs/api/m1-ipc.md) and [host observations](docs/host-preflight.md).
+An original x86-64 kernel boots in an isolated virtual machine. This is not a desktop, a production OS, or a release. The guest has no Linux kernel, network, host drive or shared folder. WSL2 is only a development host. See [scope](docs/CONTRACT.md), [M0 profile](docs/api/m0-boot.md), [input review](docs/licenses/README.md), [M1 sketch](docs/api/m1-ipc.md).
 
-Owner decision, 2026-12-28: [original x86-64 kernel](docs/adr/0001-original-kernel.md), [stable Rust](docs/adr/0002-stable-rust.md), [VM-first boot](docs/adr/0003-virtual-boot.md), [object authority and unprivileged AI](docs/adr/0004-scoped-authority.md). Other proposals are not accepted by implication.
+Nikita accepted the [kernel](docs/adr/0001-original-kernel.md), [stable Rust](docs/adr/0002-stable-rust.md), [VM-first boot](docs/adr/0003-virtual-boot.md) and [authority boundaries](docs/adr/0004-scoped-authority.md). M0 acceptance, redistribution and later proposals are separate decisions.
 
-## Local layout before the first approved commit
+## Reproduce locally
 
-All five worktrees are **uncommitted and have no base SHA**. There is no remote. The main working directory does not contain copies of the companion worktrees. Do not remove or clean them. Use `git -C C:\dev\ghostos worktree list` and inspect each directory before resuming. Plan one common history before committing independently; there are no branches to merge yet.
+The canonical checkout is C:\dev\ghostos (work/ARCH-01). All tasks share the local root e7c6f6e. The companion worktrees in C:\dev\ghostos-wt are historical branches, not required inputs. Do not remove or reset them. Results, tool staging and the recovery note live outside Git in C:\dev\ghostos-m0.
 
-| Location | Ownership | Current output |
-|---|---|---|
-| C:\dev\ghostos | work/ARCH-01 | Decisions, candidate interfaces, build identity and media checks, HOST runner |
-| C:\dev\ghostos-wt\QA-01 | work/QA-01 | Serial verdict and bounded child capture with synthetic producers only, no VM launcher |
-| C:\dev\ghostos-wt\AI-02 | work/AI-02 | Synthetic permission model and tests; no storage or inference |
-| C:\dev\ghostos-wt\LIC-01 | work/LIC-01 | Inventory, metadata check and docs/licenses/m0-candidates.md (unapproved) |
-| C:\dev\ghostos-wt\RES-01 | work/RES-01 | Synthetic resource decisions; no real scheduling or performance benchmark |
+Use a normal Ubuntu-24.04 WSL2 user with the exact staged installation. These commands do not install dependencies. Choose a new output directory each time. The checkout must be clean; build from the exact tested commit to compare hashes.
 
-## Reproduce on this PC
-
-See the [HOST test record](docs/evidence/host-checks-2026-12-28.json) for actual output, input fingerprints and the blocked readiness checks. Results are not a guest benchmark.
-
-From PowerShell, use the existing interpreter. The runner resolves sibling paths from its own file, starts no VM, downloads nothing and does not check release readiness.
-
-```powershell
-$py = "$env:LOCALAPPDATA\Python\pythoncore-3.14-64\python.exe"
-& $py -B 'C:\dev\ghostos\tools\verify_host.py'
-& $py -B 'C:\dev\ghostos-wt\LIC-01\tools\check_inventory.py' --gate m0
-& $py -B 'C:\dev\ghostos-wt\RES-01\host\resource\governor.py'
+```bash
+set -eu
+py=/home/ivan/.local/opt/ghostos-m0/ubuntu-20261228/usr/bin/python3.12
+repo=/mnt/c/dev/ghostos
+out=/mnt/c/dev/ghostos-m0/runs/my-new-run
+"$py" -I -B "$repo/tools/verify_host.py"
+"$py" -I -B "$repo/tools/verify_m0.py"
+"$py" -I -B "$repo/tools/build_m0.py" --out "$out/normal"
+"$py" -I -B "$repo/host/test/guest_run.py" --manifest "$out/normal/build.json" --out "$out/first"
+"$py" -I -B "$repo/host/test/guest_run.py" --manifest "$out/normal/build.json" --out "$out/cold20" --trials 20
+"$py" -I -B "$repo/host/test/guest_run.py" --manifest "$out/normal/build.json" --out "$out/no-media" --no-media --timeout 12
 ```
 
-The second command is intentionally separate. Exit 1 means dependencies still block the gate; it is not a successful boot and must not be hidden. Exit 2 means invalid inventory. A metadata approval would still require an independent byte-level verification. The two optional engine checks use `--gate ai-llama` and `--gate ai-candle`.
+For the negative matrix, supply a genuine previous normal build from an ancestor commit with the same tool lock. This is separate from the no-media control. Run after building the checkout's HEAD.
 
-The third command prints the synthetic eight-tick resource trace. It changes no host settings and cannot grant authority. Next: review M0 reference settings with Nikita, complete traceable pins and notices in LIC-01, then obtain independent build and boot evidence. Keep launch logs and model data out of source control.
+```bash
+previous=/mnt/c/dev/ghostos-m0/runs/7698d11/normal
+"$py" -I -B "$repo/tools/negative_m0.py" --current "$out/normal" --previous "$previous" --out "$out/negative"
+```
+
+- HOST tests use synthetic data. Preflight uses a paused QMP process. Neither counts as a boot.
+- The builder reads Git blobs, uses a fresh offline Cargo target, checks ELF segments and reads back the ISO. Build ID covers the source commit plus 13 fields. SHA-256 of finished binaries is reported separately.
+- A series stops on the first failure. Never retry into the same series. Inspect raw serial, stderr and trial.json in each attempt. A correct no-media control reports control_ok, zero boot successes and no kernel marker.
+- The guest trusts the pinned loader's mappings. No IDT, memory allocator, userspace or persistent storage yet. Synthetic host policy and resource models do not implement guest functionality.
+- The separate owner review command is `"$py" -I -B "$repo/tools/check_inventory.py" --gate m0`. Exit 1 means unapproved records; exit 2 means invalid input. Neither tool verification nor a guest boot grants formal acceptance. No external upload or release.
