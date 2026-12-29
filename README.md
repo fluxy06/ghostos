@@ -1,12 +1,32 @@
-# GhostOS | private M0 experiment
+# GhostOS
 
-An original x86-64 kernel boots in an isolated virtual machine. This is not a desktop, a production OS, or a release. The guest has no Linux kernel, network, host drive or shared folder. WSL2 is only a development host. See [scope](docs/CONTRACT.md), [M0 profile](docs/api/m0-boot.md), [input review](docs/licenses/README.md), [M1 sketch](docs/api/m1-ipc.md).
+**Собственная операционная система для x86‑64.** Приватный исследовательский проект. Ядро написано на Rust без стандартной библиотеки. Первая цель достигнута: ядро загружается в изолированной QEMU и проверяет переданные загрузчиком данные. Следующий этап — управление памятью и изоляция процессов.
 
-Nikita accepted the [kernel](docs/adr/0001-original-kernel.md), [stable Rust](docs/adr/0002-stable-rust.md), [VM-first boot](docs/adr/0003-virtual-boot.md) and [authority boundaries](docs/adr/0004-scoped-authority.md). M0 acceptance, redistribution and later proposals are separate decisions.
+[План разработки](docs/ROADMAP.md) · [Архитектура и ограничения](docs/CONTRACT.md) · [Протокол M0](docs/api/m0-boot.md) · [Обмен сообщениями M1](docs/api/m1-ipc.md) · [Реестр компонентов](THIRD_PARTY.yml)
+
+## Проверенный результат M0
+
+| Проверка | Результат на коммите `ef536d8` |
+|---|---|
+| Холодные загрузки | 20/20 в основной серии и 20/20 в независимой копии на том же ПК |
+| Медиана до метки ядра | 2,858 и 2,787 с |
+| Независимая сборка | Ядро и образ ISO побайтно совпали |
+| Контроль без носителя | 0 загрузок GhostOS, прошивка работала |
+| Отказы | Все 7 сценариев отклонены по ожидаемым причинам |
+| Проверки на хосте | 97 тестов на Windows и те же 97 в WSL2 |
+
+Виртуальная машина не имеет сети, общих папок и доступа к физическим накопителям. WSL2 — только среда разработки. Образы, журналы и сторонние пакеты хранятся отдельно. Это не установочный выпуск. Доступ к репозиторию не означает права распространять компоненты.
+
+## Карта проекта
+
+- [kernel](kernel) — вход в ядро, обработка данных Limine и проверка карты памяти.
+- [boot](boot) — конфигурация загрузчика. [tools](tools) — сборка и проверка происхождения компонентов.
+- [host/test](host/test) — независимое наблюдение за QEMU и проверка результатов.
+- [docs/adr](docs/adr) — принятые архитектурные решения. [Словарь](GLOSSARY.md) поясняет терминологию.
 
 ## Reproduce locally
 
-The canonical checkout is C:\dev\ghostos (work/ARCH-01). All tasks share the local root e7c6f6e. The companion worktrees in C:\dev\ghostos-wt are historical branches, not required inputs. Do not remove or reset them. Results, tool staging and the recovery note live outside Git in C:\dev\ghostos-m0.
+The canonical checkout is C:\dev\ghostos (main). All tasks share the local root e7c6f6e. The companion worktrees in C:\dev\ghostos-wt are historical branches, not required inputs. Do not remove or reset them. Results, tool staging and the recovery note live outside Git in C:\dev\ghostos-m0.
 
 Use a normal Ubuntu-24.04 WSL2 user with the exact staged installation. These commands do not install dependencies. Choose a new output directory each time. The checkout must be clean; build from the exact tested commit to compare hashes.
 

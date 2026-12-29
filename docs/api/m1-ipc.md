@@ -1,6 +1,6 @@
 # ARCH-01 / M1 interface sketch
 
-Proposal for the API-01 owner. Not a stable ABI, SDK or implementation. No syscall numbers assigned. Freeze separately after review; no M1 execution before the M0 gate.
+Proposal for the API-01 owner. Not a stable ABI, SDK or implementation. No syscall numbers assigned. Nikita authorized starting M1 after the technical M0 checks. Freeze the ABI separately after review.
 
 ## System call proposal
 
