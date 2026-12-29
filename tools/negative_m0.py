@@ -20,7 +20,8 @@ def negative(out, name, bundle, expected, lock, reason, status, marker, *, timeo
     serial = (path / "serial.log").read_bytes()
     m.require(not info["boot_ok"] and info["reason"] == reason
               and info["exit_code"] == status and info["timed_out"] == timeout
-              and not info["error"] and not info["truncated"]
+              and info["error"] == (reason if status is None else "")
+              and not info["truncated"]
               and not (path / "stderr.log").read_bytes().strip(), f"{name}: {info['reason']}")
     if status is None:
         m.require(info["pid"] is None and not serial, f"{name}: emulator started")

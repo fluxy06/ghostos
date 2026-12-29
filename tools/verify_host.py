@@ -8,7 +8,7 @@ import sys
 def main():
     root = Path(__file__).resolve().parents[1]
     suites = (
-        ("ARCH-01/LIC-01", root / "tools", ("test_build_identity.py", "test_build_m0.py", "test_inventory.py", "test_verify_m0.py")),
+        ("ARCH-01/LIC-01", root / "tools", ("test_build_identity.py", "test_build_m0.py", "test_inventory.py", "test_negative_m0.py", "test_verify_m0.py")),
         ("QA-01", root / "host/test",
          ("test_guest_run.py", "test_serial_verdict.py", "test_fixture_capture.py")),
         ("AI-02", root / "host/policy", ("test_policy.py",)),

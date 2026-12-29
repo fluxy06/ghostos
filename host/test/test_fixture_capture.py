@@ -1,6 +1,7 @@
 """HOST process lifecycle checks using only the controlled Python producer."""
 
 import subprocess
+import sys
 import threading
 import unittest
 from unittest.mock import patch
@@ -64,7 +65,10 @@ class FixtureCaptureTests(unittest.TestCase):
     def test_timeout_and_reaping_after_marker_even_when_pipes_closed(self):
         for scenario in ("stall", "closed_stall"):
             with self.subTest(scenario=scenario):
-                result = self.capture_and_check_cleanup(scenario, 1_000_000_000)
+                # Windows process startup can exceed a second under load.
+                # Still reap well before the fixture safety stop at 8 s.
+                budget = 3_000_000_000 if sys.platform == "win32" else 1_000_000_000
+                result = self.capture_and_check_cleanup(scenario, budget)
                 self.assertEqual(result.serial, LINE)
                 self.assertTrue(result.timed_out)
                 self.assertLess(result.elapsed_ns, 5_000_000_000)
